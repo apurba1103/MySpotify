@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spotify Clone</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="logo">
+  <img src="logo.png" alt="MySpotify Logo" class="logo-img">
+  <span>MySpotify</span>
+</div>
+
+    <nav>
+      <ul>
+        <li><a href="#" class="nav-link active" data-page="home">🏠 Home</a></li>
+        <li><a href="#" class="nav-link" data-page="search">🔍 Search</a></li>
+        <li><a href="#" class="nav-link" data-page="library">📚 Library</a></li>
+        <li><a href="#" class="nav-link" data-page="about">ℹ️ About</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Main -->
+  <main class="content">
+    <!-- Home Section -->
+    <section id="home" class="page active">
+      <h2>All Songs</h2>
+      <div class="songs-container" id="songsList"></div>
+    </section>
+
+    <!-- Search Section -->
+    <section id="search" class="page">
+      <h2>Search</h2>
+      <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="What do you want to listen to?" />
+      </div>
+      <div class="songs-container" id="searchResults"></div>
+    </section>
+
+
+    <!-- Library Section -->
+    <section id="library" class="page">
+      <h2>Your Library</h2>
+      <div id="libraryList" class="library-list"></div>
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about" class="page">
+      <h2>About</h2>
+      <p>
+
+        Hi, I’m Apurba Ganguly, the creator of this Spotify Clone project. As a passionate learner and developer, I
+        enjoy building projects that combine creativity, design, and technology to deliver real user experiences. Music
+        has always inspired me, and that’s why I chose to recreate Spotify — one of the most popular and user-friendly
+        music platforms in the world.
+
+        This Spotify Clone is a web-based application designed to bring the feel of Spotify into a lightweight,
+        custom-built environment. It includes key features such as browsing songs with album covers, searching through a
+        music library, creating a personalized “Liked Songs” collection, and a functional player with play, pause, and
+        skip controls. The design draws inspiration from Spotify’s modern and minimal aesthetic, with custom styling to
+        ensure smooth usability.
+
+        I built this project to sharpen my skills in HTML, CSS, and JavaScript, while also experimenting with UI/UX
+        patterns from real-world applications. It demonstrates how powerful front-end technologies can be in creating
+        interactive and visually appealing web apps.
+
+        This project is still evolving, with future goals to include playlists, volume control, and dynamic data
+        integration. It’s a journey of learning, coding, and sharing my passion for music through development.</p>
+    </section>
+  </main>
+
+  <!-- Bottom Player -->
+  <footer class="player">
+    <div class="player-details">
+      <img id="cover" src="images/1.jpg" alt="cover" />
+      <div>
+        <h4 id="songTitle">Select a song</h4>
+        <p id="artistName">Unknown Artist</p>
+      </div>
+    </div>
+    <div class="controls">
+      <button id="prev">⏮</button>
+      <button id="play">▶️</button>
+      <button id="next">⏭</button>
+    </div>
+    <div class="progress-container">
+      <input type="range" id="progress" value="0" max="100" />
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
